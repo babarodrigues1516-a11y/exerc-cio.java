@@ -1,0 +1,28 @@
+<script>
+    // Questão 06: Exibir todos os números primos até N
+    
+    let N = parseInt(prompt("Digite um número inteiro N:"));
+    let primosEncontrados = []; // Lista para guardar os primos
+
+    // Loop principal: percorre de 2 até N
+    for (let numero = 2; numero <= N; numero++) {
+        let ehPrimo = true;
+
+        // Loop secundário: verifica se 'numero' é primo
+        for (let i = 2; i <= Math.sqrt(numero); i++) {
+            if (numero % i === 0) {
+                ehPrimo = false;
+                break;
+            }
+        }
+
+        // Se após o teste ele continua sendo primo, adicionamos à lista
+        if (ehPrimo) {
+            primosEncontrados.push(numero);
+        }
+    }
+
+    // Exibe o resultado final
+    alert("Os números primos entre 1 e " + N + " são: " + primosEncontrados.join(", "));
+    console.log("Primos encontrados:", primosEncontrados);
+</script>

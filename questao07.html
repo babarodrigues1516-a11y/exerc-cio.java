@@ -1,0 +1,20 @@
+<script>
+    // Questão 07: Calcular o fatorial de um número
+    
+    let n = parseInt(prompt("Digite um número inteiro para calcular o fatorial:"));
+    let fatorial = 1;
+
+    // Se o número for negativo, não existe fatorial
+    if (n < 0) {
+        alert("Não existe fatorial de número negativo!");
+    } else {
+        // Estrutura de repetição para multiplicar os números
+        for (let i = 1; i <= n; i++) {
+            fatorial = fatorial * i;
+        }
+
+        // Exibe o resultado
+        alert("O fatorial de " + n + " é: " + fatorial);
+        console.log(n + "! = " + fatorial);
+    }
+</script>

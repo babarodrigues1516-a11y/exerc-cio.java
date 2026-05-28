@@ -1,0 +1,34 @@
+<script>
+    // Questão 09: Cadastro e contagem de idades
+    
+    let maiores = 0;
+    let menores = 0;
+    let nome = "";
+
+    // O loop continua enquanto o nome for diferente de "sair"
+    while (true) {
+        nome = prompt("Digite o nome da pessoa (ou 'sair' para encerrar):");
+
+        // Verifica se o usuário quer parar
+        if (nome.toLowerCase() === 'sair') {
+            break;
+        }
+
+        let idade = parseInt(prompt("Digite a idade de " + nome + ":"));
+
+        // Classifica a idade
+        if (idade >= 18) {
+            maiores++;
+        } else {
+            menores++;
+        }
+    }
+
+    // Exibe os resultados ao final
+    let resultado = "Maiores de idade: " + maiores + "\nMenores de idade: " + menores;
+    
+    alert(resultado);
+    console.log("Relatório Final:");
+    console.log("Total de maiores de idade:", maiores);
+    console.log("Total de menores de idade:", menores);
+</script>

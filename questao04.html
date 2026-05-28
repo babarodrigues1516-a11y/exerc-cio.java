@@ -1,0 +1,23 @@
+<script>
+    // Questão 04: Conversor com escolha do usuário
+
+    // 1. Entrada de dados
+    let temp = Number(prompt("Digite o valor da temperatura:"));
+    let tipo = prompt("Qual a conversão desejada? Digite 'C' para Celsius ou 'F' para Fahrenheit").toUpperCase();
+
+    // 2. Processamento e Decisão
+    if (tipo === 'C') {
+        // O usuário quer converter para Celsius (input era Fahrenheit)
+        let c = (temp - 32) * 5 / 9;
+        alert(temp + "°F é igual a " + c.toFixed(2) + "°C");
+    } 
+    else if (tipo === 'F') {
+        // O usuário quer converter para Fahrenheit (input era Celsius)
+        let f = (temp * 9 / 5) + 32;
+        alert(temp + "°C é igual a " + f + "°F");
+    } 
+    else {
+        // Caso o usuário digite algo que não seja C ou F
+        alert("Opção inválida! Por favor, digite apenas C ou F.");
+    }
+</script>

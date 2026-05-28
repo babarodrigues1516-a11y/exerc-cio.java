@@ -1,0 +1,40 @@
+<script>
+    // Questão 10: Cálculos com quantidade indeterminada de números
+    
+    let soma = 0;
+    let contador = 0;
+    let maior = -Infinity; // Começa com o menor valor possível
+    let menor = Infinity;  // Começa com o maior valor possível
+    let numero;
+
+    while (true) {
+        numero = parseInt(prompt("Digite um número inteiro (ou 0 para encerrar):"));
+
+        // Critério de parada
+        if (numero === 0) {
+            break;
+        }
+
+        // Processamento
+        soma += numero;
+        contador++;
+
+        if (numero > maior) maior = numero;
+        if (numero < menor) menor = numero;
+    }
+
+    // Cálculo da média (apenas se houver números digitados)
+    if (contador > 0) {
+        let media = soma / contador;
+
+        let mensagem = "Soma: " + soma + 
+                       "\nMédia: " + media.toFixed(2) + 
+                       "\nMaior: " + maior + 
+                       "\nMenor: " + menor;
+
+        alert(mensagem);
+        console.log("Resultados:", {soma, media, maior, menor});
+    } else {
+        alert("Nenhum número foi digitado.");
+    }
+</script>

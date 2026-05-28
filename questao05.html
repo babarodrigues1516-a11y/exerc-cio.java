@@ -1,0 +1,26 @@
+<script>
+    // Questão 05: Verificar se um número é primo
+    
+    let numero = parseInt(prompt("Digite um número inteiro:"));
+    let ehPrimo = true;
+
+    // Números menores ou iguais a 1 não são primos
+    if (numero <= 1) {
+        ehPrimo = false;
+    } else {
+        // Testamos divisores de 2 até a metade do número
+        for (let i = 2; i <= numero / 2; i++) {
+            if (numero % i === 0) {
+                ehPrimo = false; // Achou um divisor, não é primo
+                break;           // Para a busca imediatamente
+            }
+        }
+    }
+
+    // Saída do resultado
+    if (ehPrimo) {
+        alert(numero + " é um número primo!");
+    } else {
+        alert(numero + " não é um número primo.");
+    }
+</script>
